@@ -1,0 +1,11 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Installeurs / binaires
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
