@@ -1,4 +1,4 @@
-# Projet d'apprentissage BI : Supply Chain Cosmétiques
+# DW_COSMETICS – Data Warehouse & prédiction des ventes
 
 Ce projet de Business Intelligence et de Machine Learning porte sur la chaîne d'approvisionnement d'une entreprise de cosmétiques. On y trouve les données brutes, un entrepôt de données SQL Server (`DW_COSMETICS`), un rapport Power BI, des notebooks de Machine Learning et un tableau de bord web en Streamlit.
 
