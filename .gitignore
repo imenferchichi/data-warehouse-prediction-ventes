@@ -9,3 +9,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Énoncé du projet (non publié)
+Supply chain - PA-BI.pdf

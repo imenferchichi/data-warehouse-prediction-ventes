@@ -6,7 +6,6 @@ Ce projet de Business Intelligence et de Machine Learning porte sur la chaîne d
 
 | Chemin | Description |
 |---|---|
-| `Supply chain - PA-BI.pdf` | Énoncé ou cahier des charges du projet |
 | `Data/Data/` | Données sources : produits, matières premières, stocks, production, commandes 2022-2024, sauvegarde SQL Server (`supplyChain.bak`) |
 | `ML_Cosmetics/dw_cosmetics.pbi.pbix` | Rapport Power BI construit sur l'entrepôt `DW_COSMETICS` |
 | `ML_Cosmetics/ML_Cosmetics_corrige.ipynb` | Notebook de Machine Learning (version corrigée) |
